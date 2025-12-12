@@ -1,0 +1,27 @@
+======================================================================
+BLOCKCHAIN IoT MONITORING - STATISTICAL REPORT
+======================================================================
+
+Total Readings: 28
+
+TEMPERATURE STATISTICS:
+  Average: 4.33°C
+  Min: 3.70°C
+  Max: 4.76°C
+  Violations: 0 (0.0%)
+
+HUMIDITY STATISTICS:
+  Average: 48.59%
+  Min: 44.79%
+  Max: 52.83%
+  Violations: 0 (0.0%)
+
+BLOCKCHAIN PERFORMANCE:
+  Avg Gas Used: 266811 units
+  Min Gas: 247750 units
+  Max Gas: 301174 units
+  Avg Latency: 76 ms
+  Min Latency: 51 ms
+  Max Latency: 127 ms
+
+======================================================================
